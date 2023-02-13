@@ -1,0 +1,4 @@
+En aquesta pràctica d'introducció al GitHub s'ha hagut de crear un compte a la mateixa pàgina amb el correu de la universitat (u1979799@campus.udg.edu), crear un respositori amb nom p_individual os se li penjarà l'script index.HTML prèviament descarregat del Moodle, crear una pàgina web amb GitHub Pages i un token que permeti accedir al respositori des de BAS o el Mòbil, pel que s'ha hagut de penjar juntament amb el link de la pàgina web a Bas.
+També s'han creat un label i una sèrie de issues per anar marcant el nostre procès durant el curs.
+
+El token ha estat creat anant a editar el nostre perfil > Developer Settings > Personal Acces Tokens > Tokens (classic) > Generate New Token (classic) amb el nom BAS
